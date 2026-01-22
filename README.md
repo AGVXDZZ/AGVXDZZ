@@ -1,4 +1,7 @@
-## Hi there 👋
+Juan Santiago
+👨‍💼 3M, Intel
+🎓 Oregon State BS, Arizona State MS
+
 
 <!--
 **AGVXDZZ/AGVXDZZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
